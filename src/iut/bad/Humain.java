@@ -40,6 +40,7 @@ public class Humain implements Consommation {
     // Surcharge pour utiliser la valeur par défaut de 100 jours
     public void ami(Humain autreHumain) {
         ami(autreHumain, 100);
+        ami(autreHumain, 200);
     }
     
    
